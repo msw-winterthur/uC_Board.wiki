@@ -1,0 +1,27 @@
+# Microchip Studio
+«Microchip Studio» ist eine «Integrated Developer Environment» (IDE). Es ist also eine Entwicklungsumgebung, die alles beinhaltet:
+* Editor
+  * Hier kann Programmcode geschrieben werden.
+* Compiler
+  * Der Compiler übersetzt den geschriebenen Programmcode in einen Maschinencode. Der Maschinencode kann von einem Mikrocontroller interpretiert werden, nicht aber von einem Menschen.
+* Downloader
+  * Der Downloader wird verwendet, um Maschinencode auf einen Prozessor zu laden. Nach dem downloaden des Maschinencodes kann der Code vom Mikrocontroller ausgeführt werden.
+
+Um ein Programm auf einer Hardware zu testen sind folgende Schritte notwendig:
+1. Programmcode schreiben (Editor)
+1. Programm in Maschinensprache übersetzen (kompilieren)
+1. Programm auf den Mikrocontroller herunterladen (Downloader)
+1. Programm auf dem Mikrocontroller ausführen.
+
+## Installation
+Lade das Programm «Microchip Studio» von dieser Seite herunter:
+
+[https://www.microchip.com/en-us/development-tools-tools-and-software/microchip-studio-for-avr-and-sam-devices](https://www.microchip.com/en-us/development-tools-tools-and-software/microchip-studio-for-avr-and-sam-devices)
+
+Die Installation kann mit den Standardeinstellungen durchgeführt werden.
+
+## Einrichtung
+Es Empfiehlt sich «Microchip Studio» wie folgt einzurichten.
+
+### Advanced Mode
+
