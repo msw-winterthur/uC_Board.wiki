@@ -30,3 +30,10 @@ Der Advanced Mode kann im «Microchip Studio» Fenster oben rechts eingestellt w
 
 ### Color Theme
 Tools --> Options -->
+
+![Envirinment, General](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/colorTheme.png)
+
+### Zeilennummern
+Tools --> Options -->
+
+![Texteditor, All Languages, General, Line Numbers](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/zeilennummern.png)
