@@ -37,3 +37,6 @@ Tools --> Options -->
 Tools --> Options -->
 
 ![Texteditor, All Languages, General, Line Numbers](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/zeilennummern.png)
+
+### Einrücken mit Leerzeichen
+Häufig arbeiten an einem Softwareprojekt verschiedene Entwickler mit verschiedenen Entwicklungumgebungen. Das bedeutet
