@@ -27,3 +27,6 @@ Es Empfiehlt sich «Microchip Studio» wie folgt einzurichten.
 ![oben Rechts auf den Modus klicken](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/advancedMode.png)
 
 Der Advanced Mode kann im «Microchip Studio» Fenster oben rechts eingestellt werden.
+
+### Color Theme
+Tools --> Options -->
