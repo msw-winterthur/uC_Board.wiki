@@ -91,3 +91,8 @@ ACHTUNG: Hier wird gezeigt wie ein allgemeines neues Projekt in «Microchip Stud
 Falls ein Projekt geöffnet ist, aber das Projektverzeichnis (Solution Explorer) nicht angezeigt wird kann dieser über das Menu eingeblentet werden:
 
 View --> Solution Explorer
+
+# Projekt öffnen
+Um ein Projekt zu öffnen, muss das File mit der Endung **".atsln"** geöffnet werden. Andere Datentypen können von "Microchip Studio" zwar angezeigt und bearbeitet werden, spätestens wenn man die Änderungen aber ausprobieren will, muss das gesamte Projekt anstatt ein einzelnes File geöffnet werden.
+
+# Programm testen/herunterladen
