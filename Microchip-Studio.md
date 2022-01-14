@@ -95,6 +95,8 @@ View --> Solution Explorer
 # Projekt öffnen
 Um ein Projekt zu öffnen, muss das File mit der Endung **".atsln"** geöffnet werden. Andere Datentypen können von "Microchip Studio" zwar angezeigt und bearbeitet werden, spätestens wenn man die Änderungen aber ausprobieren will, muss das gesamte Projekt anstatt ein einzelnes File geöffnet werden.
 
+Falls es sich um ein ZIP-File oder ein anderes Archiv handelt, muss dieses entpackt werden bevor das ".atsln"-File geöffnet wird.
+
 Falls das Projektverzeichnis nicht angezeigt wir, öffne den [Solution Exploreer](https://github.com/msw-winterthur/uC_Board/wiki/Microchip-Studio#projektverzeichnis-solution-explorer-anzeigen)
 
 # Programm testen/herunterladen
