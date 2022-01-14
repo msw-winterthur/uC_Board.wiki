@@ -87,7 +87,7 @@ ACHTUNG: Hier wird gezeigt wie ein allgemeines neues Projekt in «Microchip Stud
 1. Weiter
 1. Das Projekt ist jetzt eingerichtet.
 
-### Projektverzeichnis (Solution Explorer) Anzeigen
+## Projektverzeichnis (Solution Explorer) Anzeigen
 Falls ein Projekt geöffnet ist, aber das Projektverzeichnis (Solution Explorer) nicht angezeigt wird kann dieser über das Menu eingeblentet werden:
 
 View --> Solution Explorer
