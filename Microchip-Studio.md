@@ -75,7 +75,7 @@ VAssistX --> Visual Assist Options -->
 
 
 # Ein neues Projekt erstellen
-ACHTUNG: Hier wird gezeigt wie ein allgemeines neues Projekt in «Microchip Studio» Erstellt wird. Um ein Projekt speziell für das uC-Board zu eröffnen, gehen weiter zum Kapitel Vorlagen.
+ACHTUNG: Hier wird gezeigt wie ein allgemeines neues Projekt in «Microchip Studio» Erstellt wird. Um eine Vorlage für das uC-Board zu herunter zu laden gehe zu [Vorlagen](https://github.com/msw-winterthur/uC_Board/wiki#programmvorlagen).
 
 1. Microchip Studio öffnen
 1. File --> New --> Project
