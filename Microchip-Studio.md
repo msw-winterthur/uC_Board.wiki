@@ -21,36 +21,59 @@ Lade das Programm «Microchip Studio» von dieser Seite herunter:
 Die Installation kann mit den Standardeinstellungen durchgeführt werden.
 
 ## Einrichtung
-<details>
-  <summary>Es Empfiehlt sich «Microchip Studio» wie folgt einzurichten (aufklappen).</summary>
-
+Es Empfiehlt sich «Microchip Studio» wie folgt einzurichten (aufklappen).
 
 ### Advanced Mode
-![oben Rechts auf den Modus klicken](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/advancedMode.png)
+<details>
+  <summary>Anzeigen</summary>
 
-Der Advanced Mode kann im «Microchip Studio» Fenster oben rechts eingestellt werden.
+Oben rechts im Fenster kann der Modus gändert werden.
+
+![oben Rechts auf den Modus klicken](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/advancedMode.png)
+</details>
+
+
 
 ### Color Theme
+<details>
+  <summary>Anzeigen</summary>
+
 Tools --> Options -->
 
 ![Envirinment, General](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/colorTheme.png)
+</details>
+
 
 ### Zeilennummern
+<details>
+  <summary>Anzeigen</summary>
+
 Tools --> Options -->
 
 ![Texteditor, All Languages, General, Line Numbers](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/zeilennummern.png)
+</details>
+
 
 ### Einrücken mit Leerzeichen
 Häufig arbeiten an einem Softwareprojekt verschiedene Entwickler mit verschiedenen Entwicklungsumgebungen. Das bedeutet, dass in ein und dem selben Softwareprojekt verschiedene Editoren zum Einsatz kommen. Dies wiederum führt zu Problemen, weil jeder Editor eine andere Tabulatorbreite und Tabulatoren beim Programmieren häufig verwendet werden. Dieses Problem wird gelöst, indem anstelle von Tabulatoren Leerzeichen eingesetzt werden. Ein Tabulator ist also nicht mehr ein grosses Abstand, sondern eine gewisse Anzahl Leerzeichen. Die meisten Editoren unterstützen diese Funktion von Haus aus:
+<details>
+  <summary>Anzeigen</summary>
 
 Tools --> Options -->
 
 ![Text Editor, All Languages, Tabs](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/tabsLeerzeichen.png)
+</details>
+
 
 ### Passende Klammern hervorheben
+<details>
+  <summary>Anzeigen</summary>
+
 VAssistX --> Visual Assist Options -->
 
 ![Highlighting](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/klammernHervorheben.png)
-
 </details>
+
+
+
 
