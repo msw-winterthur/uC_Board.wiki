@@ -20,7 +20,7 @@ Lade das Programm «Microchip Studio» von dieser Seite herunter:
 
 Die Installation kann mit den Standardeinstellungen durchgeführt werden.
 
-## Einrichtung
+## Empfohlene Einstellungen
 Es Empfiehlt sich «Microchip Studio» wie folgt einzurichten (aufklappen).
 
 ### Advanced Mode
@@ -75,5 +75,20 @@ VAssistX --> Visual Assist Options -->
 </details>
 
 
+## Ein neues Projekt erstellen
+ACHTUNG: Hier wird gezeigt wie ein allgemeines neues Projekt in «Microchip Studio» Erstellt wird. Um ein Projekt speziell für das uC-Board zu eröffnen, gehen weiter zum Kapitel Vorlagen.
 
+1. Microchip Studio öffnen
+1. File --> New --> Project
+1. Wähle "GCC Executable Project C/C++"
+1. Gib einen aussagekräftigen Namen ein. Achtung: keine Sonderzeichen (auch nicht ä ö ü)!
+1. Wähle einen Speicherort, dieser muss in einem Ordner sein, von dem du ein automatisiertes Backup hast.
+1. Weiter
+1. Wähle in der "Device Selection" den "ATmega2560". Tipp: Nutze das Suchfeld oben rechts.
+1. Weiter
+1. Das Projekt ist jetzt eingerichtet.
 
+### Projektverzeichnis (Solution Explorer) Anzeigen
+Falls ein Projekt geöffnet ist, aber das Projektverzeichnis (Solution Explorer) nicht angezeigt wird kann dieser über das Menu eingeblentet werden:
+
+View --> Solution Explorer
