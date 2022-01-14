@@ -5,7 +5,7 @@ Hier findest du eine Übersicht über den Inhalt dieses Wikis.
 * Software die wir einsetzen
   * [Microchip Studio](https://github.com/msw-winterthur/uC_Board/wiki/Microchip-Studiohttps://github.com/msw-winterthur/uC_Board/wiki/Microchip-Studio) ist unsere Entwicklungsumgebung
   * [Notepad++](https://github.com/msw-winterthur/uC_Board/wiki/Notepad-Plus-Plus) ist ein starker zusätzlicher Editor
-  * [GitHub ](https://github.com/msw-winterthur/uC_Board/wiki/Git)verwenden wir um unsere Programme zu versionieren
+  * [GitHub](https://github.com/msw-winterthur/uC_Board/wiki/Git) verwenden wir um unsere Programme zu versionieren
 * [Programmvorlagen](TBD)
   * Hier sind Vorlagen und Beispiele abgelegt.
 * [C-Programmieren Grundkurs](TBD)
