@@ -88,7 +88,7 @@ ACHTUNG: Hier wird gezeigt wie ein allgemeines neues Projekt in «Microchip Stud
 1. Das Projekt ist jetzt eingerichtet.
 
 ## Projektverzeichnis (Solution Explorer) Anzeigen
-Falls ein Projekt geöffnet ist, aber das Projektverzeichnis (Solution Explorer) nicht angezeigt wird kann dieser über das Menu eingeblentet werden:
+Falls ein Projekt geöffnet ist, aber das Projektverzeichnis (Solution Explorer) nicht angezeigt wird kann dieser über das Menu eingeblendet werden:
 
 View --> Solution Explorer
 
@@ -98,3 +98,23 @@ Um ein Projekt zu öffnen, muss das File mit der Endung **".atsln"** geöffnet w
 Falls das Projektverzeichnis nicht angezeigt wir, öffne den [Solution Exploreer](https://github.com/msw-winterthur/uC_Board/wiki/Microchip-Studio#projektverzeichnis-solution-explorer-anzeigen)
 
 # Programm testen/herunterladen
+
+## Verbinden
+Das uC-Board muss gespiesen sein --> die Power LED muss leuchten.
+
+Die Atmel ICE Box beziehungsweise den Atmel ICA PCBA mit dem USB-Kabel an den Computer anschliessen. Die Rote LED auf der Box/dem PCB sollte leuchten.
+
+Jetzt den AVR-Anschluss (auf beiden Bildern links) mit Hilfe des Flachbandkabels mit dem uC-Board verbinden.
+
+<details>
+  <summary>Atmel ICE Box</summary>
+
+![Atmel ICE Box](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/IT_ATMEL_ICE_02.png)
+</details>
+
+<details>
+  <summary>Atmel ICE PCBA</summary>
+
+![Atmel ICE PCBA](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/ATMEL-ICE_PCBA_01.png)
+</details>
+
