@@ -1,1 +1,1 @@
-Verbesserungsvorschläge und andere Anmerkungen sind willkommen. Erfasse einfach einen neuen [Issue...](https://github.com/msw-winterthur/uC_Board/issues)
+**Verbesserungsvorschläge und andere Anmerkungen sind willkommen. Erfasse einfach einen neuen [Issue...](https://github.com/msw-winterthur/uC_Board/issues)**
