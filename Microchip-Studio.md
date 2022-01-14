@@ -1,4 +1,3 @@
-# Microchip Studio
 «Microchip Studio» ist eine «Integrated Developer Environment» (IDE). Es ist also eine Entwicklungsumgebung, die alles beinhaltet:
 * Editor
   * Hier kann Programmcode geschrieben werden.
@@ -13,14 +12,14 @@ Um ein Programm auf einer Hardware zu testen sind folgende Schritte notwendig:
 1. Programm auf den Mikrocontroller herunterladen (Downloader)
 1. Programm auf dem Mikrocontroller ausführen.
 
-## Installation
+# Installation
 Lade das Programm «Microchip Studio» von dieser Seite herunter:
 
 [https://www.microchip.com/en-us/development-tools-tools-and-software/microchip-studio-for-avr-and-sam-devices](https://www.microchip.com/en-us/development-tools-tools-and-software/microchip-studio-for-avr-and-sam-devices)
 
 Die Installation kann mit den Standardeinstellungen durchgeführt werden.
 
-## Empfohlene Einstellungen
+# Empfohlene Einstellungen
 Es Empfiehlt sich «Microchip Studio» wie folgt einzurichten (aufklappen).
 
 ### Advanced Mode
@@ -75,7 +74,7 @@ VAssistX --> Visual Assist Options -->
 </details>
 
 
-## Ein neues Projekt erstellen
+# Ein neues Projekt erstellen
 ACHTUNG: Hier wird gezeigt wie ein allgemeines neues Projekt in «Microchip Studio» Erstellt wird. Um ein Projekt speziell für das uC-Board zu eröffnen, gehen weiter zum Kapitel Vorlagen.
 
 1. Microchip Studio öffnen
