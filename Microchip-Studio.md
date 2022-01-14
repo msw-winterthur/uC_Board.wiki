@@ -104,7 +104,7 @@ Das uC-Board muss gespiesen sein --> die Power LED muss leuchten.
 
 Die Atmel ICE Box beziehungsweise den Atmel ICA PCBA mit dem USB-Kabel an den Computer anschliessen. Die Rote LED auf der Box/dem PCB sollte leuchten.
 
-Jetzt den AVR-Anschluss (auf beiden Bildern links) mit Hilfe des Flachbandkabels mit dem uC-Board verbinden.
+Jetzt den AVR-Anschluss (auf beiden Bildern links) mit Hilfe des Flachbandkabels mit dem uC-Board verbinden. Die Grüne LED auf der Box/dem PCB sollte leuchten.
 
 <details>
   <summary>Atmel ICE Box</summary>
@@ -118,3 +118,25 @@ Jetzt den AVR-Anschluss (auf beiden Bildern links) mit Hilfe des Flachbandkabels
 ![Atmel ICE PCBA](https://raw.githubusercontent.com/wiki/msw-winterthur/uC_Board/media/ATMEL-ICE_PCBA_01.png)
 </details>
 
+## Programm herunterladen
+### Übersetzen (kompilieren, engl: compile)
+1. Im Menu auf "Build"
+1. "Build Solution"
+Falls ein Fehler auftritt muss dieser im Code behoben werden, bevor das Programm heruntergeladen werden kann.
+
+### Herunterladen
+Wird ein Projekt zum ersten Mal heruntergeladen, muss noch eine ICE-Box gewählt werden:
+1. Im Menu auf "Project"
+1. ganz unten auf "_Projektname_ Properties"
+1. links auf "Tools"
+1. "selected debugger/programmer" auf "Atmel-ICE ..." setzen
+1. "Interface" auf "JTAG" setzen
+1. optional kann die "JTAG Clock" auf maximal ca. 2.5 MHz gesetzt werden. Falls das Herunterladen häufig fehlschlägt sollte die "JTAG Clock" wieder zurück auf 200 kHz gestellt werden.
+1. optional kann "Use external Reset" aktiviert werden. Dies empfiehlt sich vor allem, wenn das Herunterladen häufig fehlschlägt.
+
+Ab jetzt kann das Programm mit folgenden Befehlen heruntergeladen werden.
+
+1. Im Menu auf "Debug"
+1. "Start Without Debugging"
+
+Falls die das Herunterladen fehlschlägt, am besten nochmals **alles** ausstecken und wieder einstecken. Falls das nicht hilft, "Microchip Studio" schliessen und erneut öffnen...
