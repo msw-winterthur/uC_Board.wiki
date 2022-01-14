@@ -1,3 +1,4 @@
+# Notepad ++
 C-Programme bestehen aus «.c» und «.h» Files (C-Files und H-Files). Da wir mit «Microchip Studio» arbeiten, haben wir jeweils noch ein Projektfile mit Endung «.atsln», das ebenfalls zu unserem Programm gehört. Es ist wichtig, dass nur dieses Projektfile mit «Microchip Studio» geöffnet wird und keine C-Files und H-Files. Leider geschieht dies ziemlich schnell aus Versehen, da diese Files nach der Installation von «Microchip Studio» automatisch auch mit diesem geöffnet werden.
 Es empfiehlt sich, «Notepad++», einer der besten Editoren, zu installieren, damit C-Files und H-Files mit «Notepad++» und nicht versehentlich mit «Microchip Studio» geöffnet werden.
 
