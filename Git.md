@@ -8,3 +8,4 @@ Wir verwenden Github:
 
 [GitHub.com](https://github.com/)
 
+[Und den Desktop-Client von Github](https://desktop.github.com/)
