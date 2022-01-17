@@ -106,7 +106,7 @@ Das uC-Board muss gespiesen sein --> die Power LED muss leuchten.
 
 Die Atmel ICE Box beziehungsweise den Atmel ICA PCBA mit dem USB-Kabel an den Computer anschliessen. Die Rote LED auf der Box/dem PCB sollte leuchten.
 
-Jetzt den AVR-Anschluss (auf beiden Bildern links) mit Hilfe des Flachbandkabels mit dem uC-Board verbinden. Die Grüne LED auf der Box/dem PCB sollte leuchten.
+Jetzt den AVR-Anschluss (auf beiden Bildern **rechts**) mit Hilfe des Flachbandkabels mit dem uC-Board verbinden. Die Grüne LED auf der Box/dem PCB sollte leuchten.
 
 <details>
   <summary>Atmel ICE Box</summary>
