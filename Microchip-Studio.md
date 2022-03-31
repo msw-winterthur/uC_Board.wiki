@@ -20,7 +20,7 @@ Lade das Programm «Microchip Studio» von dieser Seite herunter:
 Die Installation kann mit den Standardeinstellungen durchgeführt werden.
 
 # Empfohlene Einstellungen
-Es Empfiehlt sich «Microchip Studio» wie folgt einzurichten (aufklappen).
+Es Empfiehlt sich «Microchip Studio» wie folgt einzurichten:
 
 ### Advanced Mode
 <details>
